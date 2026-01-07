@@ -1,0 +1,9 @@
+{
+    "User": true,
+    "Company": true,
+    "Auth": true,
+    "Applicant": true,
+    "Core": true,
+    "Admin": true,
+    "ApplicationController": true
+}
